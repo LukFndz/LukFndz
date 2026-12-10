@@ -8,7 +8,7 @@ Hey I'm Luca 👋
 
 A Developer from Argentina, focused on creating interactive experiences and clean, scalable systems.
 
-I work mainly with Unity (C#) and .NET Framework (ASP.NET - WinForms), and I'm currently expanding into Go.
+I work mainly with Unity (C#) and .NET Framework (ASP.NET - WinForms), and I'm currently expanding into C++.
 
 I enjoy building games, tools, and backend services - and I'm always learning something new.
 
